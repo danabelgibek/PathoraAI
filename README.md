@@ -153,20 +153,13 @@ npm run typecheck  # проверка типов
 
 ## 7. Роли участников команды
 
-> **Капитану:** заполните таблицу перед сабмитом — это обязательный пункт README по
-> регламенту (раздел 05 Положения).
-
 | Участник | Роль | Вклад |
-Хамида — CEO & Pitch Lead
- Лидер команды, стратегия развития, защита проекта перед жюри и Q&A.
- Дана Белгібек — CTO & Lead AI Developer  
- Архитектура веб-платформы Pathora, интеграция AI Matching и GitHubdeployment.  
-Feruza Shamshimetova — Lead UI/UX Designer
- Проектирование интерфейса пользователя, адаптивный дизайн и визуальные активы.
- Nurai Zhadiger — Data Analyst & Product Researcher
- Сбор и структурирование базы данных ВУЗов, анализ алгоритмов шансов на грант.
- Fazilat Kholmirzayeva — EdTech Specialist & Growth Lead
- Разработка бизнес-модели, путь пользователя (UX Flow) и стратегия вывода на рынок.
+| --- | --- | --- |
+| Хамида | CEO & Pitch Lead | Лидер команды, стратегия развития, защита проекта перед жюри и Q&A |
+| Дана Белгібек | CTO & Lead Developer | Архитектура веб-платформы, алгоритм подбора программ (rule-based matching), деплой на GitHub Pages |
+| Feruza Shamshimetova | Lead UI/UX Designer | Проектирование интерфейса, адаптивный дизайн, визуальные материалы |
+| Nurai Zhadiger | Data Analyst & Product Researcher | Сбор и структурирование базы вузов, анализ логики оценки шансов |
+| Fazilat Kholmirzayeva | EdTech Specialist & Growth Lead | Бизнес-модель, пользовательский путь (UX flow), стратегия выхода на рынок |
 
 ## 8. Источники данных
 
